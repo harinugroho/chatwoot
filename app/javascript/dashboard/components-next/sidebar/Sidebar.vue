@@ -172,6 +172,12 @@ const menuItems = computed(() => {
           to: accountScopedRoute('conversation_unattended'),
         },
         {
+          name: 'Kanban',
+          label: 'Kanban',
+          activeOn: ['kanban_view'],
+          to: accountScopedRoute('kanban_view'),
+        },
+        {
           name: 'Folders',
           label: t('SIDEBAR.CUSTOM_VIEWS_FOLDER'),
           icon: 'i-lucide-folder',
